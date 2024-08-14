@@ -39,7 +39,7 @@ Output: Confirmation message, User ID creation, Profile page initialization.
 Input: Group Name, Description, Privacy Settings (Public/Private).
 Output: Confirmation message, Group ID creation, Redirect to group page.
 
-*Forum Posting:
+* Forum Posting:
 Input: Post Title, Content, Tags, Attached Files (if any).
 Output: Post ID creation, Post visibility on forum, Confirmation message.
 
