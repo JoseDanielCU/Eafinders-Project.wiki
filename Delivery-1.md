@@ -28,7 +28,7 @@ Some possible limitations for the reach of our page include:
 DBMS: DataBase Management System
 
 # Requirements
-* a)
+a)
 * User Registration:
 
 Input: Username, Email, Password, Profile Picture.
