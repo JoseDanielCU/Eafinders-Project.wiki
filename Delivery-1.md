@@ -44,7 +44,7 @@ DBMS: DataBase Management System
 ## Design constraints
 
 # Video
-This is the link of the video that explains the EAFINDERS website project
+This is the video that explains the EAFINDERS website project
 
 * Link https://www.youtube.com/watch?v=lwAEEipru8o
 
