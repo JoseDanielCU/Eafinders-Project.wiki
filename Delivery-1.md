@@ -45,6 +45,7 @@ DBMS: DataBase Management System
 
 # Video
 This is the link of the video that explains the EAFINDERS website project
-*https://www.youtube.com/watch?v=lwAEEipru8o
+
+* Link https://www.youtube.com/watch?v=lwAEEipru8o
 
 # Project Managment
