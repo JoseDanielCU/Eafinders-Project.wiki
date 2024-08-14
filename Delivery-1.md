@@ -60,6 +60,483 @@ Fragmented communication channels: The website integrates multiple communication
 
 ## External interfaces
 
+1. Open Posts
+
+* Name: Open Posts
+
+* Description of Purpose: Allows users to create and share posts publicly in forums or specific groups.
+
+* Source of Input: User-generated content.
+
+* Destination of Output: Displayed in forums, user profiles, and group pages.
+
+* Valid Range: Text length between 1 and 5000 characters, image files up to 10 MB.
+
+* Units of Measure: Characters for text, MB for images.
+
+* Timing: Immediate posting upon submission, visible in real-time.
+
+* Relationships: Linked to user profiles, forums, and potentially other posts.
+
+* Screen Formats/Organization: Post editor with a text box, media upload options, and post buttons.
+
+* Window Formats/Organization: Main content area with sidebar options for category selection.
+
+* Data Formats: UTF-8 for text, JPEG/PNG for images.
+
+* Command Formats: Submit, cancel, preview.
+
+* End Messages: "Your post has been successfully submitted."
+
+2. User Register
+
+* Name: User Registration
+
+* Description of Purpose: Allows new users to create an account on the platform.
+
+* Source of Input: User-provided details (name, email, password, etc.).
+
+* Destination of Output: User database.
+
+* Valid Range: Email in standard format, password with at least 8 characters.
+
+* Units of Measure: Characters.
+
+* Timing: Immediate account creation upon submission, redirect to login page.
+
+* Relationships: Initial input for all other functions (login, profile creation).
+
+* Screen Formats/Organization: Form fields for name, email, password, and other optional details.
+
+* Window Formats/Organization: Full-screen form with progress indicators.
+
+* Data Formats: JSON for data submission.
+
+* Command Formats: Submit, reset.
+
+* End Messages: "Registration successful. Please check your email to confirm your account."
+
+3. User Login
+
+* Name: User Login
+
+* Description of Purpose: Authenticates users to access their accounts.
+
+* Source of Input: Username/email and password.
+
+* Destination of Output: Authentication system and user session creation.
+
+* Valid Range: Email/username in standard format, valid password.
+
+* Units of Measure: Characters.
+
+* Timing: Immediate authentication and session creation upon submission.
+
+* Relationships: Prerequisite for accessing user-specific content (profile, posts, etc.).
+
+* Screen Formats/Organization: Login fields for email/username and password.
+
+* Window Formats/Organization: Compact login window with options for forgotten password recovery.
+
+* Data Formats: Encrypted JSON.
+
+* Command Formats: Submit, forgot password.
+
+* End Messages: "Login successful. Redirecting to your dashboard."
+
+4. Edit Profile
+
+* Name: Edit Profile
+
+* Description of Purpose: Allows users to modify personal information and preferences.
+
+* Source of Input: User-provided updates (bio, profile picture, etc.).
+
+* Destination of Output: Updated user profile in the database.
+
+* Valid Range: Text fields, image file size.
+
+* Units of Measure: Characters, MB for images.
+
+* Timing: Immediate update upon submission.
+
+* Relationships: Updates linked to user posts, comments, and profile display.
+
+* Screen Formats/Organization: Editable fields for profile information.
+
+* Window Formats/Organization: Profile editing window with sections for different information.
+
+* Data Formats: JSON, JPEG/PNG.
+
+* Command Formats: Save, cancel.
+
+* End Messages: "Your profile has been successfully updated."
+
+5. Forums
+
+* Name: Forums
+
+* Description of Purpose: Facilitates discussions among users on various topics.
+
+* Source of Input: User-generated content (posts, comments).
+
+* Destination of Output: Forum pages, notifications to subscribed users.
+
+* Valid Range: Text length and media attachments.
+
+* Units of Measure: Characters, MB for media.
+
+* Timing: Immediate post visibility, real-time updates.
+
+* Relationships: Linked to user profiles, specific topics, and categories.
+
+* Screen Formats/Organization: Organized by categories, threads, and posts.
+
+* Window Formats/Organization: Main forum page with category navigation.
+
+* Data Formats: UTF-8, JSON, JPEG/PNG.
+
+* Command Formats: Post, reply, subscribe.
+
+* End Messages: "Your post has been added to the forum."
+
+6. Global Chat
+
+* Name: Global Chat
+
+* Description of Purpose: Allows real-time communication among all users.
+
+* Source of Input: User messages.
+
+* Destination of Output: Displayed in the chat window for all participants.
+
+* Valid Range: Text length, media file size.
+
+* Units of Measure: Characters, MB for media.
+
+* Timing: Real-time message delivery.
+
+* Relationships: Linked to user profiles and online status.
+
+* Screen Formats/Organization: Chat window with input box and message history.
+
+* Window Formats/Organization: Chat panel within the main site layout.
+
+* Data Formats: JSON, UTF-8.
+
+* Command Formats: Send, upload, emoji.
+
+* End Messages: No end message; ongoing communication.
+
+7. Add Friends
+
+* Name: Add Friends
+
+* Description of Purpose: Allows users to send and accept friend requests.
+
+* Source of Input: User-initiated friend request.
+
+* Destination of Output: Notification to the recipient and update in both users' friend lists.
+
+* Valid Range: User IDs.
+
+* Units of Measure: N/A.
+
+* Timing: Immediate notification upon request and acceptance.
+
+* Relationships: Linked to user profiles and friend-related features.
+
+* Screen Formats/Organization: Profile page with friend request button.
+
+* Window Formats/Organization: Pop-up or modal for sending/accepting requests.
+
+* Data Formats: JSON.
+
+* Command Formats: Add, accept, reject.
+
+* End Messages: "Friend request sent" or "Friend request accepted."
+
+8. Delete Friends
+
+* Name: Delete Friends
+
+* Description of Purpose: Allows users to remove someone from their friend list.
+
+* Source of Input: User-initiated removal.
+
+* Destination of Output: Update in both users' friend lists.
+
+* Valid Range: User IDs.
+
+* Units of Measure: N/A.
+
+* Timing: Immediate update upon action.
+
+* Relationships: Linked to user profiles and friend-related features.
+
+* Screen Formats/Organization: Friend list with remove option.
+
+* Window Formats/Organization: Pop-up confirmation window.
+
+* Data Formats: JSON.
+
+* Command Formats: Remove, confirm.
+
+* End Messages: "Friend removed from your list."
+
+9. User and Forums Search
+
+* Name: User and Forums Search
+
+* Description of Purpose: Allows users to search for other users or specific forum posts/topics.
+
+* Source of Input: User search query.
+
+* Destination of Output: Search results displayed on the screen.
+
+* Valid Range: Keywords in various fields (username, post title, content).
+
+* Units of Measure: Characters.
+
+* Timing: Real-time or near-real-time search results.
+
+* Relationships: Linked to user profiles, forums, posts.
+
+* Screen Formats/Organization: Search bar with filter options.
+
+* Window Formats/Organization: Search results page with categories for users, posts, topics.
+
+* Data Formats: JSON.
+
+* Command Formats: Search, filter.
+
+* End Messages: No specific end message; display of results.
+
+10. Monitors System
+
+* Name: Monitors System
+
+* Description of Purpose: Allows designated students (monitors) to provide academic advice to others.
+
+* Source of Input: Advice or guidance from monitors.
+
+* Destination of Output: Advice displayed to students seeking help.
+
+* Valid Range: Text length and content relevance.
+
+* Units of Measure: Characters.
+
+* Timing: Real-time or scheduled advice sessions.
+
+* Relationships: Linked to user profiles, academic topics.
+
+* Screen Formats/Organization: Advice interface with input fields for monitors and display sections for students.
+
+* Window Formats/Organization: Dedicated monitor dashboard and student view.
+
+* Data Formats: JSON, UTF-8.
+
+* Command Formats: Submit, schedule.
+
+* End Messages: "Advice successfully submitted."
+
+11. University News
+
+* Name: University News
+
+* Description of Purpose: Displays news and updates related to the university.
+
+* Source of Input: University administration or authorized users.
+
+* Destination of Output: News feed on the homepage or a dedicated section.
+
+* Valid Range: Text length, media file size.
+
+* Units of Measure: Characters, MB for media.
+
+* Timing: Scheduled or immediate publication.
+
+* Relationships: Linked to user profiles and homepage display.
+
+* Screen Formats/Organization: News feed layout with headlines, images, and summaries.
+
+* Window Formats/Organization: Homepage section or dedicated news page.
+
+* Data Formats: JSON, UTF-8, JPEG/PNG.
+
+* Command Formats: Publish, schedule.
+
+* End Messages: "News successfully published."
+
+12. Reporting System
+
+* Name: Reporting System
+
+* Description of Purpose: Allows users to report inappropriate content or behavior.
+
+* Source of Input: User-generated reports.
+
+* Destination of Output: Notifications to moderators, entry in the moderation queue.
+
+* Valid Range: Report reason codes, description text.
+
+* Units of Measure: Characters.
+
+* Timing: Immediate notification to moderators.
+
+* Relationships: Linked to moderation system and reported content.
+
+* Screen Formats/Organization: Reporting interface with options for report reasons and additional comments.
+
+* Window Formats/Organization: Pop-up report form.
+
+* Data Formats: JSON.
+
+* Command Formats: Submit, cancel.
+
+* End Messages: "Report submitted. Thank you for helping us maintain a safe community."
+
+13. Moderation System
+
+* Name: Moderation System
+
+* Description of Purpose: Enables moderators to review and manage reported content or behavior.
+
+* Source of Input: Reports from users, content flagged for review.
+
+* Destination of Output: Actions taken on content (deletion, warnings, bans).
+
+* Valid Range: Content IDs, user IDs, action codes.
+
+* Units of Measure: N/A.
+
+* Timing: Real-time or scheduled moderation actions.
+
+* Relationships: Linked to reporting system, user profiles, posts.
+
+* Screen Formats/Organization: Moderator dashboard with tools for managing reports and actions.
+
+* Window Formats/Organization: Moderation queue and detailed content review screens.
+
+* Data Formats: JSON.
+
+* Command Formats: Approve, delete, warn, ban.
+
+* End Messages: "Action taken successfully."
+
+14. Post Like System
+
+* Name: Post Like System
+
+* Description of Purpose: Allows users to like or react to posts.
+
+* Source of Input: User interactions (likes).
+
+* Destination of Output: Updated like count on posts, notifications to post authors.
+
+* Valid Range: User IDs, post IDs.
+
+* Units of Measure: N/A.
+
+* Timing: Immediate update upon interaction.
+
+* Relationships: Linked to user profiles and posts.
+
+* Screen Formats/Organization: Like buttons on posts.
+
+* Window Formats/Organization: Posts display with like counts.
+
+* Data Formats: JSON.
+
+* Command Formats: Like, unlike.
+
+* End Messages: No specific end message; visual confirmation of the action.
+
+15. Carpool System
+
+* Name: Carpool System
+
+* Description of Purpose: Enables users to organize or join carpools.
+
+* Source of Input: User-generated carpool offers or requests.
+
+* Destination of Output: Carpool listings, notifications to interested users.
+
+* Valid Range: User locations, available seats, date/time.
+
+* Units of Measure: Characters, dates, times.
+
+* Timing: Scheduled rides, real-time matching.
+
+* Relationships: Linked to user profiles and travel schedules.
+
+* Screen Formats/Organization: Carpool creation form, search interface.
+
+* Window Formats/Organization: Carpool dashboard with listings.
+
+* Data Formats: JSON.
+
+* Command Formats: Offer ride, search ride, join.
+
+* End Messages: "Carpool created successfully."
+
+16. Student Store
+
+* Name: Student Store
+
+* Description of Purpose: An online marketplace for students to buy or sell items.
+
+* Source of Input: User-generated listings.
+
+* Destination of Output: Storefront display, transaction records.
+
+* Valid Range: Item descriptions, prices, images.
+
+* Units of Measure: Characters, currency, MB for images.
+
+* Timing: Listings are immediate or scheduled.
+
+* Relationships: Linked to user profiles and transactions.
+
+* Screen Formats/Organization: Product listing forms, shopping cart interface.
+
+* Window Formats/Organization: Storefront with categories and filters.
+
+* Data Formats: JSON, JPEG/PNG.
+
+* Command Formats: Add to cart, purchase, list item.
+
+* End Messages: "Item listed successfully."
+
+17. Polls System
+
+* Name: Polls System
+
+* Description of Purpose: Allows users to create and participate in polls.
+
+* Source of Input: Poll creator’s questions, user responses.
+
+* Destination of Output: Poll results display, notifications to participants.
+
+* Valid Range: Question text, options, response data.
+
+* Units of Measure: Characters.
+
+* Timing: Real-time voting and result updates.
+
+* Relationships: Linked to user profiles, forum posts, and discussions.
+
+* Screen Formats/Organization: Poll creation interface, voting interface.
+
+* Window Formats/Organization: Polls section with active and closed polls.
+
+* Data Formats: JSON.
+
+* Command Formats: Create poll, vote, view results.
+
+* End Messages: "Poll created successfully."
+
+
 ## Functions
 
 * Open Posts: The ability for users to create, view, and manage public posts.
