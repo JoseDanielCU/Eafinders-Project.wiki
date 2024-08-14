@@ -579,48 +579,49 @@ guidance.
 ## Performance requirements
 
 
-*Initial Load Time: The webpage should load within 3 seconds for first-time visitors with a standard broadband connection (5 Mbps).
+* Initial Load Time: The webpage should load within 3 seconds for first-time visitors with a standard broadband connection (5 Mbps).
 
-*Subsequent Load Time: The webpage should load within 1.5 seconds for returning visitors, taking advantage of caching mechanisms.
+* Subsequent Load Time: The webpage should load within 1.5 seconds for returning visitors, taking advantage of caching mechanisms.
 
-*Time to Interactive: The webpage should become fully interactive within 5 seconds for first-time visitors.
+* Time to Interactive: The webpage should become fully interactive within 5 seconds for first-time visitors.
 
-*Above-the-Fold Content: The content visible above the fold should load within 1 second.
+* Above-the-Fold Content: The content visible above the fold should load within 1 second.
 
-*Time to First Byte (TTFB): The TTFB should be less than 200 ms.
+* Time to First Byte (TTFB): The TTFB should be less than 200 ms.
 
-*Input Latency: The delay between user input and visible response should be less than 100 ms.
+* Input Latency: The delay between user input and visible response should be less than 100 ms.
 
-*Animation Smoothness: All animations and transitions should run at a minimum of 60 frames per second (FPS).
+* Animation Smoothness: All animations and transitions should run at a minimum of 60 frames per second (FPS).
 
-*Performance for Low-End Devices: The webpage should be optimized to load within 5 seconds on low-end devices with a 3G connection.
+* Performance for Low-End Devices: The webpage should be optimized to load within 5 seconds on low-end devices with a 3G connection.
 
-*Graceful Degradation: The website should maintain core functionality and accessibility when JavaScript is disabled or on older browsers.
+* Graceful Degradation: The website should maintain core functionality and accessibility when JavaScript is disabled or on older browsers.
 
-*Cross-Browser Performance: Ensure that the website performs consistently across all major browsers (Chrome, Firefox, Safari, Edge) and versions released within the last two years.
+* Cross-Browser Performance: Ensure that the website performs consistently across all major browsers (Chrome, Firefox, Safari, Edge) and versions released within the last two years.
 
-*Device Responsiveness: The site should be fully responsive and perform optimally on various devices, including desktops, tablets, and smartphones.
-*Initial Load Time: The webpage should load within 3 seconds for first-time visitors with a standard broadband connection (5 Mbps).
+* Device Responsiveness: The site should be fully responsive and perform optimally on various devices, including desktops, tablets, and smartphones.
 
-*Subsequent Load Time: The webpage should load within 1.5 seconds for returning visitors, taking advantage of caching mechanisms.
+* Initial Load Time: The webpage should load within 3 seconds for first-time visitors with a standard broadband connection (5 Mbps).
 
-*Time to Interactive: The webpage should become fully interactive within 5 seconds for first-time visitors.
+* Subsequent Load Time: The webpage should load within 1.5 seconds for returning visitors, taking advantage of caching mechanisms.
 
-*Above-the-Fold Content: The content visible above the fold should load within 1 second.
+* Time to Interactive: The webpage should become fully interactive within 5 seconds for first-time visitors.
 
-*Time to First Byte (TTFB): The TTFB should be less than 200 ms.
+* Above-the-Fold Content: The content visible above the fold should load within 1 second.
 
-*Input Latency: The delay between user input and visible response should be less than 100 ms.
+* Time to First Byte (TTFB): The TTFB should be less than 200 ms.
 
-*Animation Smoothness: All animations and transitions should run at a minimum of 60 frames per second (FPS).
+* Input Latency: The delay between user input and visible response should be less than 100 ms.
 
-*Performance for Low-End Devices: The webpage should be optimized to load within 5 seconds on low-end devices with a 3G connection.
+* Animation Smoothness: All animations and transitions should run at a minimum of 60 frames per second (FPS).
 
-*Graceful Degradation: The website should maintain core functionality and accessibility when JavaScript is disabled or on older browsers.
+* Performance for Low-End Devices: The webpage should be optimized to load within 5 seconds on low-end devices with a 3G connection.
 
-*Cross-Browser Performance: Ensure that the website performs consistently across all major browsers (Chrome, Firefox, Safari, Edge) and versions released within the last two years.
+* Graceful Degradation: The website should maintain core functionality and accessibility when JavaScript is disabled or on older browsers.
 
-*Device Responsiveness: The site should be fully responsive and perform optimally on various devices, including desktops, tablets, and smartphones.
+* Cross-Browser Performance: Ensure that the website performs consistently across all major browsers (Chrome, Firefox, Safari, Edge) and versions released within the last two years.
+
+* Device Responsiveness: The site should be fully responsive and perform optimally on various devices, including desktops, tablets, and smartphones.
 
 ## Logical database requirements
 
