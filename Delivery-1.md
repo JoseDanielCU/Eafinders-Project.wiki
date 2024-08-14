@@ -35,6 +35,7 @@ Input: Username, Email, Password, Profile Picture.
 Output: Confirmation message, User ID creation, Profile page initialization.
 
 * Group Chat Creation:
+
 Input: Group Name, Description, Privacy Settings (Public/Private).
 Output: Confirmation message, Group ID creation, Redirect to group page.
 
