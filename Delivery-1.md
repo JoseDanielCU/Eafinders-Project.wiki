@@ -28,6 +28,9 @@ Some possible limitations for the reach of our page include:
 DBMS: DataBase Management System
 
 #Requirements
+* User Registration:
+** Input: Username, Email, Password, Profile Picture.
+** Output: Confirmation message, User ID creation, Profile page initialization.
 
 # Specific requirements
 
