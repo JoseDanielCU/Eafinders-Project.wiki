@@ -32,20 +32,25 @@ a)
 * User Registration:
 
 Input: Username, Email, Password, Profile Picture.
+
 Output: Confirmation message, User ID creation, Profile page initialization.
 
 * Group Chat Creation:
 
 Input: Group Name, Description, Privacy Settings (Public/Private).
+
 Output: Confirmation message, Group ID creation, Redirect to group page.
 
 * Forum Posting:
 Input: Post Title, Content, Tags, Attached Files (if any).
+
 Output: Post ID creation, Post visibility on forum, Confirmation message.
 
 c)
 Difficulty making friends on campus: The platform takes on the challenge of forming connections in a college environment, particularly for introverted students or those new to campus.
+
 Lack of specialized discussion platforms: It solves the problem of students not having a dedicated space to discuss specific study topics in depth, unlike generalized social media platforms.
+
 Fragmented communication channels: The website integrates multiple communication channels (forums, chats, private groups) into a single platform, reducing the need for multiple apps or services.
 
 
