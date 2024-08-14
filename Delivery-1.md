@@ -111,3 +111,6 @@ This is the video that explains the EAFINDERS website project
 * Link https://www.youtube.com/watch?v=lwAEEipru8o
 
 # Project Managment
+Here is the link of the actual developments of the project managment
+
+https://github.com/users/JoseDanielCU/projects/6/views/1
