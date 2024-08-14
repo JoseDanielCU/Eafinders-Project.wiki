@@ -26,3 +26,23 @@ Some possible limitations for the reach of our page include:
 
 ## Definitions
 DBMS: DataBase Management System
+
+#Requirements
+
+# Specific requirements
+
+## External interfaces
+
+## Functions
+
+## Usability requirements
+
+## Performance requirements
+
+## Logical database requirements
+
+## Design constraints
+
+# Video
+
+# Project Managment
