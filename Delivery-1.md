@@ -28,7 +28,7 @@ Some possible limitations for the reach of our page include:
 DBMS: DataBase Management System
 
 # Requirements
-a)
+
 * User Registration:
 
 Input: Username, Email, Password, Profile Picture.
@@ -47,7 +47,7 @@ Input: Post Title, Content, Tags, Attached Files (if any).
 
 Output: Post ID creation, Post visibility on forum, Confirmation message.
 
-c)
+
 Difficulty making friends on campus: The platform takes on the challenge of forming connections in a college environment, particularly for introverted students or those new to campus.
 
 Lack of specialized discussion platforms: It solves the problem of students not having a dedicated space to discuss specific study topics in depth, unlike generalized social media platforms.
