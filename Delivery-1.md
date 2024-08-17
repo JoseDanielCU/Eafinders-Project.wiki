@@ -578,7 +578,7 @@ guidance.
 * Effectiveness:
 1. At least 95% of users should be able to complete key tasks (such as creating a forum, posting a message, or joining a carpool) without assistance or errors on their first attempt.
 2. The system must have an error rate of less than 2% on critical tasks. Any errors that occur must be reported.
-3. Users should be able to navigate to the desired section (e.g. forums, ridesharing, tutoring services) easily.
+3. Users should be able to navigate to the desired section ( forums, carpooling , tutoring services) easily.
 
 * Efficiency:
 4. The application should minimize loading times, with a target of page load times under 2 seconds on average.
