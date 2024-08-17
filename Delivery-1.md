@@ -626,6 +626,14 @@ guidance.
 ## Logical database requirements
 
 ## Design constraints
+* University platform compatibility: The application must integrate with the existing university system. No significant changes in this system are allowed, so the new platform must be compatible and respect the existing data structure.
+
+* Compliance with Privacy Regulations: The application must comply with data protection regulations. This includes implementing security measures to protect students' personal information and obtaining consent for data usage.
+
+* Performance and Scalability: The system must handle a large number of simultaneous users, especially during peak periods like the start of the semester or university events. 
+
+* Content Regulations: All user-generated content, including forums and posts, must include a moderation and reporting system to ensure compliance with these guidelines.
+
 
 # Video
 This is the video that explains the EAFINDERS website project
