@@ -634,6 +634,10 @@ guidance.
 
 * Content Regulations: All user-generated content, including forums and posts, must include a moderation and reporting system to ensure compliance with these guidelines.
 
+* Data Backup and Recovery: The system must include a reliable data backup and recovery plan to prevent data loss in case of hardware failures, software issues, or other emergencies. This includes regular backups and a well-defined process for restoring data.
+
+* User Feedback and Support: The platform should include mechanisms for users to provide feedback and report issues.
+
 
 # Video
 This is the video that explains the EAFINDERS website project
