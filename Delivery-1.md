@@ -576,24 +576,24 @@ guidance.
 
 ## Usability requirements
 * Effectiveness:
-At least 95% of users should be able to complete key tasks (such as creating a forum, posting a message, or joining a carpool) without assistance or errors on their first attempt.
-The system must have an error rate of less than 2% on critical tasks. Any errors that occur must be reported.
-Users should be able to navigate to the desired section (e.g. forums, ridesharing, tutoring services) easily.
+1. At least 95% of users should be able to complete key tasks (such as creating a forum, posting a message, or joining a carpool) without assistance or errors on their first attempt.
+2. The system must have an error rate of less than 2% on critical tasks. Any errors that occur must be reported.
+3. Users should be able to navigate to the desired section (e.g. forums, ridesharing, tutoring services) easily.
 
 * Efficiency:
-The application should minimize loading times, with a target of page load times under 2 seconds on average.
-The application should be optimized to use minimal system resources (CPU, memory), ensuring smooth performance.
-New users should require no more than 10 minutes to become familiar with the primary functions of the application.
+4. The application should minimize loading times, with a target of page load times under 2 seconds on average.
+5. The application should be optimized to use minimal system resources (CPU, memory), ensuring smooth performance.
+6. New users should require no more than 10 minutes to become familiar with the primary functions of the application.
 
 * Satisfaction:
-The interface should be visually appealing. The design should be consistent with the university's brand and be eye-catching for the target group of students.
-The application should provide a mechanism for users to give feedback on their experience. This feedback should be monitored to continuously improve the usability of the system.
+7. The interface should be visually appealing. The design should be consistent with the university's brand and be eye-catching for the target group of students.
+8. The application should provide a mechanism for users to give feedback on their experience. This feedback should be monitored to continuously improve the usability of the system.
 
 * Accessibility:
-Users should have the option to customize certain aspects of the interface, such as text size, color contrast, and language, to suit their personal needs and preferences.
+10. Users should have the option to customize certain aspects of the interface, such as text size, color contrast, and language, to suit their personal needs and preferences.
 
 * Recovery:
-The system should provide features that enable users to reverse actions, like deleting a post or exiting a forum, to avoid unintentional data loss.
+11. The system should provide features that enable users to reverse actions, like deleting a post or exiting a forum, to avoid unintentional data loss.
 
 
 
