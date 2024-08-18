@@ -1021,35 +1021,89 @@ guidance.
 
 ## Logical database requirements
 * Login:
+
 1. Types of data involved:
 
 * Email Address (String)
 * Password (String)
 * Profile Picture (String - URL or Binary)
 * User Description (String)
+
 2. Frequency of use:
 
 * Each time a user attempts to log in.
+
 3. Access capabilities:
 
 * Users can enter their email and password to access their account.
 * The system verifies the email and password against the stored records.
 * The profile picture and user description are loaded upon successful login for display purposes.
+
 4. Data entities and their relationships:
 
 * User ↔ Email Address (One-to-One): Each user has a unique email address.
 * User ↔ Password (One-to-One): Each user has a password associated with their account.
 * User ↔ Profile Picture (One-to-One): Each user has one profile picture.
 * User ↔ User Description (One-to-One): Each user has a description associated with their profile.
+
 5. Integrity constraints:
 
 * The email address must be unique in the database.
 * The password must be stored securely.
 * The profile picture must be in a valid format and size.
 * The user description should have a character limit to ensure it fits within the design of the platform.
+
 6. Data retention requirements:
 
 * The email, password, profile picture, and user description are retained as long as the user's account is active.
+
+* Create Forums:
+
+1. Types of Data Involved:
+
+* ForumID (Integer, Primary Key): Unique identifier for each forum.
+* Forum Title (String): The name or title of the forum.
+* Forum Description (String): Brief description of the forum and its purpose.
+* Creation Date (Date): The date when the forum was created.
+* Forum Owner (User Reference): The user who created the forum.
+
+2. Frequency of Use:
+
+* Each time a user wants to create a new forum.
+* Each time a user joins or interacts with a forum.
+
+3. Access Capabilities:
+
+* Users must provide a title and a description to create a forum.
+* The system records the creation date of the forum.
+* Users can join or leave forums, and their membership is tracked.
+* The forum is linked to the user who created it and to the users who join it.
+
+4. Data Entities and Their Relationships:
+
+* Forum ↔ ForumID (One-to-One): Each forum has a unique identifier.
+* Forum ↔ Forum Title (One-to-One): Each forum has a unique title.
+* Forum ↔ Forum Description (One-to-One): Each forum has a description.
+* Forum ↔ Creation Date (One-to-One): Each forum has a creation date.
+* Forum ↔ Forum Owner (Many-to-One): Each forum is created by a single user, but a user can create multiple forums.
+* User ↔ Forum (Many-to-Many): Users can join multiple forums and each forum can have multiple users. This is managed through the ForumMemberships table.
+
+5. Integrity Constraints:
+
+* The ForumID must be unique.
+* The title of the forum should be unique within the context of forums created by the same user.
+* The description of the forum should fit within a character limit to ensure proper display.
+* The creation date should be recorded automatically when the forum is created.
+* The association between users and forums should be tracked accurately.
+
+6. Data Retention Requirements:
+
+* Information about the forum (ForumID, title, description, creation date, owner) is retained as long as the forum is active.
+* Membership information (which users are members of which forums) is retained as long as the forum is active and as long as the user’s membership status is valid.
+* If a forum is deleted, the related information should be removed or archived according to the platform’s data retention policies.
+* Membership records are updated when users join or leave forums.
+
+
 ## Design constraints
 * University platform compatibility: The application must integrate with the existing university system. No significant changes in this system are allowed, so the new platform must be compatible and respect the existing data structure.
 
