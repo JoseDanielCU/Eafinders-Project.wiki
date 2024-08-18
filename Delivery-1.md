@@ -57,6 +57,381 @@ Fragmented communication channels: The website integrates multiple communication
 
 
 # Specific requirements
+1. Open Posts 
+
+* Requirement: The system shall allow users to create and publish posts of up to 5,000 characters with the option to include images up to 10 MB in size. 
+
+* Necessary: Essential for user interaction and content sharing. 
+
+* Implementation Free: 
+
+* Unambiguous: Clearly specifies the character and file size limits. 
+
+* Consistent: Aligns with other content-sharing features. 
+
+* Complete: No further explanation needed to understand what is required. 
+
+* Singular: Only one capability is described (post creation). 
+
+* Feasible: Technically achievable within standard web development practices. 
+
+* Traceable: Can be traced to user needs for content creation and sharing. 
+
+* Verifiable: Can be tested by creating posts within the defined constraints. 
+
+2. User Registration 
+
+* Requirement: The system shall require users to register with a valid email address and a password containing at least 8 characters, including one uppercase letter, one lowercase letter, one number, and one special character. 
+
+* Necessary: Essential for user account creation and security. 
+
+* Implementation Free: 
+
+* Unambiguous: Clearly defines the password complexity requirements. 
+
+* Consistent: Aligns with standard security practices. 
+
+* Complete: Fully describes the requirement without needing further clarification. 
+
+* Singular: Describes only the registration requirement. 
+
+* Feasible: Achievable with current password management systems. 
+
+* Traceable: Tied to security needs and user authentication. 
+
+* Verifiable: Can be tested by attempting to register with passwords that meet or fail to meet the criteria. 
+
+3. User Login 
+
+* Requirement: The system shall authenticate users by matching the provided email and password with stored credentials, allowing access to the platform if the credentials are valid. 
+
+* Necessary: Critical for user authentication and access control. 
+
+* Implementation Free:  
+
+* Unambiguous: Clearly describes the login process. 
+
+* Consistent: Fits with other security and access requirements. 
+
+* Complete: No further explanation required. 
+
+* Singular: Focuses solely on user authentication. 
+
+* Feasible: Implementable with standard authentication methods. 
+
+* Traceable: Tied to user access requirements. 
+
+* Verifiable: Testable by attempting to log in with valid and invalid credentials. 
+
+4. Edit Profile 
+
+* Requirement: The system shall allow users to edit their profile information, including username, bio, and profile picture, with changes being saved and reflected immediately. 
+
+* Necessary: Essential for user customization and profile management. 
+
+* Implementation Free:  
+
+* Unambiguous: Clearly defines what can be edited and the expected outcome. 
+
+* Consistent: Aligns with user control over their profile. 
+
+* Complete: Fully describes the editing functionality. 
+
+* Singular: Describes the profile editing capability. 
+
+* Feasible: Achievable within the scope of user profile management. 
+
+* Traceable: Linked to user personalization needs. 
+
+* Verifiable: Can be tested by editing and saving profile information. 
+
+5. Forums 
+
+* Requirement: The system shall provide a forum feature that allows users to create threads and reply to existing threads
+
+* Necessary: Critical for enabling discussions and information exchange. 
+
+* Implementation Free:  
+
+* Unambiguous: Clearly defines the capabilities and constraints of forum posts. 
+
+* Consistent: Aligns with user interaction and content-sharing goals. 
+
+* Complete: Fully describes the forum functionality. 
+
+* Singular: Focuses solely on forum creation and interaction. 
+
+* Feasible: Technically achievable with standard web forum frameworks. 
+
+* Traceable: Tied to user needs for discussion and community engagement. 
+
+* Verifiable: Can be tested by creating and interacting with forum threads. 
+
+6. Global Chat 
+
+* Requirement: The system shall provide a global chat feature that allows all online users to send and receive messages in real-time
+
+* Necessary: Essential for real-time communication among users. 
+
+* Implementation Free:  
+
+* Unambiguous: Clearly defines the character limit and real-time requirement. 
+
+* Consistent: Fits with the need for instant communication. 
+
+* Complete: Fully describes the global chat functionality. 
+
+* Singular: Describes only the chat capability. 
+
+* Feasible: Achievable with current real-time communication technologies. 
+
+* Traceable: Linked to user needs for communication. 
+
+* Verifiable: Can be tested by sending and receiving messages within the chat. 
+
+7. Add Friends 
+
+* Requirement: The system shall allow users to send friend requests to other users and accept or decline incoming friend requests. 
+
+* Necessary: Critical for social interaction and networking. 
+
+* Implementation Free:  
+
+* Unambiguous: Clearly describes the process of adding friends. 
+
+* Consistent: Aligns with the social networking aspect of the platform. 
+
+* Complete: Fully describes the friend request functionality. 
+
+* Singular: Describes only the process of adding friends. 
+
+* Feasible: Technically achievable within the platform’s social features. 
+
+* Traceable: Linked to user needs for social connections. 
+
+* Verifiable: Can be tested by sending and accepting friend requests. 
+
+8. Delete Friends 
+
+* Requirement: The system shall allow users to remove friends from their friend list, with the change being reflected immediately. 
+
+* Necessary: Important for managing social connections. 
+
+* Implementation Free:  
+
+* Unambiguous: Clearly defines the capability to remove friends. 
+
+* Consistent: Aligns with user control over social connections. 
+
+* Complete: Fully describes the friend removal functionality. 
+
+* Singular: Focuses solely on the removal process. 
+
+* Feasible: Technically achievable. 
+
+* Traceable: Linked to user needs for managing friendships. 
+
+* Verifiable: Can be tested by removing a friend and checking the list. 
+
+9. User and Forums Search 
+
+* Requirement: The system shall provide a search feature that allows users to search for other users and forum topics using keywords, with results displayed in real-time. 
+
+* Necessary: Critical for navigating and finding content within the platform. 
+
+* Implementation Free:  
+
+* Unambiguous: Clearly defines the scope and function of the search feature. 
+
+* Consistent: Aligns with the need for content discovery. 
+
+* Complete: Fully describes the search capability. 
+
+* Singular: Describes only the search functionality. 
+
+* Feasible: Achievable with current search technologies. 
+
+* Traceable: Linked to user needs for finding information and users. 
+
+* Verifiable: Can be tested by searching for specific keywords and validating the results. 
+
+10. Monitors System 
+
+* Requirement: The system shall allow designated monitors to provide academic advice to students through a dedicated interface. 
+
+* Necessary: Essential for the academic support feature. 
+
+* Implementation Free:  
+
+* Unambiguous: Clearly defines the role and function of the monitors system. 
+
+* Consistent: Aligns with the educational goals of the platform. 
+
+* Complete: Fully describes the capability of the monitors system. 
+
+* Singular: Describes only the advice-giving function. 
+
+* Feasible: Technically achievable within the platform’s design. 
+
+* Traceable: Linked to the need for academic support. 
+
+* Verifiable: Can be tested by having a monitor provide advice through the system. 
+
+11. University News 
+
+* Requirement: The system shall display university news articles. 
+
+* Necessary: Important for keeping users informed. 
+
+* Implementation Free:  
+
+* Unambiguous: Clearly defines the content limits for news articles. 
+
+* Consistent: Aligns with the informational aspect of the platform. 
+
+* Complete: Fully describes the university news feature. 
+
+* Singular: Focuses only on the display of news articles. 
+
+* Feasible: Achievable with standard content management systems. 
+
+* Traceable: Linked to the need for distributing news. 
+
+* Verifiable: Can be tested by posting and viewing a news article within the specified constraints. 
+
+12. Reporting System 
+
+* Requirement: The system shall allow users to report posts or users for inappropriate content, with reports being sent to moderators for review. 
+
+* Necessary: Critical for maintaining community standards. 
+
+* Implementation Free:  
+
+* Unambiguous: Clearly defines the reporting process. 
+
+* Consistent: Aligns with moderation and community management needs. 
+
+* Complete: Fully describes the reporting functionality. 
+
+* Singular: Describes only the process of reporting content. 
+
+* Feasible: Technically achievable. 
+
+* Traceable: Linked to the need for community safety. 
+
+* Verifiable: Can be tested by submitting a report and verifying that it reaches moderators. 
+
+13. Moderation System 
+
+* Requirement: The system shall provide a moderation interface that allows moderators to review reported content and take actions such as deletion, warnings, or bans. 
+
+* Necessary: Essential for maintaining platform integrity. 
+
+* Implementation Free:  
+
+* Unambiguous: Clearly defines the moderation capabilities. 
+
+* Consistent: Aligns with community management needs. 
+
+* Complete: Fully describes the moderation functionality. 
+
+* Singular: Focuses solely on moderation actions. 
+
+* Feasible: Achievable with standard moderation tools. 
+
+* Traceable: Linked to the need for content and user management. 
+
+* Verifiable: Can be tested by reviewing and taking action on reported content. 
+
+14. Post Like System 
+
+* Requirement: The system shall allow users to like posts, with each like being recorded and the like count being updated immediately. 
+
+* Necessary: Important for user interaction and engagement. 
+
+* Implementation Free:  
+
+* Unambiguous: Clearly defines the liking process. 
+
+* Consistent: Aligns with other interaction features. 
+
+* Complete: Fully describes the post like functionality. 
+
+* Singular: Describes only the process of liking posts. 
+
+* Feasible: Technically achievable. 
+
+* Traceable: Linked to the need for user engagement. 
+
+* Verifiable: Can be tested by liking posts and checking the like count. 
+
+15. Carpool System 
+
+* Requirement: The system shall allow users to offer and join carpools, with each carpool listing including departure time, location, and number of available seats. 
+
+* Necessary: Important for organizing shared travel. 
+
+* Implementation Free:  
+
+* Unambiguous: Clearly defines the information required for a carpool listing. 
+
+* Consistent: Aligns with transportation needs of users. 
+
+* Complete: Fully describes the carpool functionality. 
+
+* Singular: Describes only the process of offering and joining carpools. 
+
+* Feasible: Technically achievable. 
+
+* Traceable: Linked to user needs for travel coordination. 
+
+* Verifiable: Can be tested by creating and joining carpools. 
+
+16. Student Store 
+
+* Requirement: The system shall allow users to list items for sale, with each listing including a description, price, and images, and shall support transactions between users. 
+
+* Necessary: Important for enabling an online marketplace. 
+
+* Implementation Free:  
+
+* Unambiguous: Clearly defines the requirements for item listings and transactions. 
+
+* Consistent: Aligns with user needs for buying and selling. 
+
+* Complete: Fully describes the student store functionality. 
+
+* Singular: Describes only the process of listing and selling items. 
+
+* Feasible: Technically achievable. 
+
+* Traceable: Linked to the need for a marketplace. 
+
+* Verifiable: Can be tested by listing items and completing transactions. 
+
+17. Polls System 
+
+* Requirement: The system shall allow users to create polls with up to 10 options and shall display the results in real-time as users vote. 
+
+* Necessary: Important for gathering opinions and feedback. 
+
+* Implementation Free:  
+
+* Unambiguous: Clearly defines the poll creation and voting process. 
+
+* Consistent: Aligns with user interaction needs. 
+
+* Complete: Fully describes the polls system functionality. 
+
+* Singular: Describes only the process of creating and voting in polls. 
+
+* Feasible: Technically achievable. 
+
+* Traceable: Linked to the need for user feedback and engagement. 
+
+* Verifiable: Can be tested by creating polls and verifying the accuracy of the results. 
+
+ 
 
 ## External interfaces
 
