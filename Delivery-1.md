@@ -1020,7 +1020,7 @@ guidance.
 * Device Responsiveness: The site should be fully responsive and perform optimally on various devices, including desktops, tablets, and smartphones.
 
 ## Logical database requirements
-* Login:
+### **- Login:**
 
 1. Types of data involved:
 
@@ -1057,7 +1057,7 @@ guidance.
 
 * The email, password, profile picture, and user description are retained as long as the user's account is active.
 
-* Create Forums:
+### **- Create Forums:**
 
 1. Types of Data Involved:
 
@@ -1103,7 +1103,7 @@ guidance.
 * If a forum is deleted, the related information should be removed.
 * Membership records are updated when users join or leave forums.
 
-* Create Posts:
+### **-Create Posts:**
 
 1. Types of Data Involved:
 
@@ -1151,7 +1151,7 @@ guidance.
 * Information about posts (PostID, content, image, creation date, visibility, forum association, user) is retained as long as the post is active.
 * If a post is deleted, related images should be removed.
 
-* Add Friends:
+### **- Add Friends:**
 
 1. Types of Data Involved:
 
@@ -1193,6 +1193,47 @@ guidance.
 * Information about friendships (FriendshipID, users involved, request date, status) is retained as long as the friendship is active or until a friendship is ended (e.g., one user unfriends the other).
 * If a friendship is ended, related records should be removed.
 
+### **- Edit Profile:**
+
+1. Types of Data Involved:
+
+* UserID (Integer, Primary Key): Unique identifier for each user.
+* Profile Picture (String - URL or Binary): The user’s profile picture.
+* Career (String): The user’s academic career or major.
+* Semester (Integer): The semester the user is currently enrolled in.
+* Description (String): A brief personal description or bio of the user.
+* Name (String): The full name of the user.
+
+2. Frequency of Use:
+
+* Each time a user updates their profile information.
+
+3. Access Capabilities:
+
+* Users can update their profile picture, career, semester, description, and name.
+* The system saves the updated information and reflects it in the user's profile immediately.
+
+4. Data Entities and Their Relationships:
+
+* Profile ↔ UserID (One-to-One): Each user has a unique profile.
+* Profile ↔ Profile Picture (One-to-One): Each user can have one profile picture.
+* Profile ↔ Career (One-to-One): Each user can specify their academic career.
+* Profile ↔ Semester (One-to-One): Each user specifies their current semester.
+* Profile ↔ Description (One-to-One): Each user can have one personal description.
+* Profile ↔ Name (One-to-One): Each user has a name associated with their profile.
+
+5. Integrity Constraints:
+
+* UserID must be unique.
+* Profile Picture should be in a valid format and within size limits.
+* Career should be a valid string within predefined options (if applicable).
+* Semester should be a valid number reflecting the user’s current progress.
+* Description should have a character limit to fit within the platform’s design.
+* Name should be a valid string with a character limit.
+
+6. Data Retention Requirements:
+
+* All profile information (UserID, profile picture, career, semester, description, name) is retained as long as the user’s account is active.
 
 ## Design constraints
 * University platform compatibility: The application must integrate with the existing university system. No significant changes in this system are allowed, so the new platform must be compatible and respect the existing data structure.
