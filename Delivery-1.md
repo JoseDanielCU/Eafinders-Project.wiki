@@ -1100,7 +1100,7 @@ guidance.
 
 * Information about the forum (ForumID, title, description, creation date, owner) is retained as long as the forum is active.
 * Membership information (which users are members of which forums) is retained as long as the forum is active and as long as the user’s membership status is valid.
-* If a forum is deleted, the related information should be removed or archived according to the platform’s data retention policies.
+* If a forum is deleted, the related information should be removed.
 * Membership records are updated when users join or leave forums.
 
 * Create Posts:
@@ -1149,7 +1149,49 @@ guidance.
 6. Data Retention Requirements:
  
 * Information about posts (PostID, content, image, creation date, visibility, forum association, user) is retained as long as the post is active.
-* If a post is deleted, related images should be removed or archived according to the platform’s data retention policies.
+* If a post is deleted, related images should be removed.
+
+* Add Friends:
+
+1. Types of Data Involved:
+
+* FriendshipID (Integer, Primary Key): Unique identifier for each friendship.
+* UserID1 (Integer, Foreign Key): References the UserID of the first user in the friendship.
+* UserID2 (Integer, Foreign Key): References the UserID of the second user in the friendship.
+* Request Date (Date): The date when the friend request was sent.
+* Status (String): The status of the friendship (e.g., "Pending," "Accepted," "Rejected").
+
+2. Frequency of Use:
+
+* Each time a user sends or responds to a friend request.
+
+3. Access Capabilities:
+
+* Users can send friend requests to other users.
+* Users can accept or reject friend requests.
+* The system tracks the status of each friend request.
+* Accepted friend requests create a bi-directional friendship between two users.
+
+4. Data Entities and Their Relationships:
+
+* Friendship ↔ FriendshipID (One-to-One): Each friendship has a unique identifier.
+* Friendship ↔ UserID1 (Many-to-One): Each friendship involves one user as the requester.
+* Friendship ↔ UserID2 (Many-to-One): Each friendship involves another user as the recipient.
+* Friendship ↔ Request Date (One-to-One): Each friendship has a request date.
+* Friendship ↔ Status (One-to-One): Each friendship has a status indicating its current state.
+
+5. Integrity Constraints:
+
+* FriendshipID must be unique.
+* UserID1 and UserID2 must reference valid users.
+* Status should be constrained to valid values (e.g., "Pending," "Accepted," "Rejected").
+* A friendship should only be created once both users have accepted the friend request.
+* Users should not be able to send multiple friend requests to the same user if a request is already pending.
+
+6. Data Retention Requirements:
+
+* Information about friendships (FriendshipID, users involved, request date, status) is retained as long as the friendship is active or until a friendship is ended (e.g., one user unfriends the other).
+* If a friendship is ended, related records should be removed.
 
 
 ## Design constraints
