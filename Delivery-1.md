@@ -1103,6 +1103,54 @@ guidance.
 * If a forum is deleted, the related information should be removed or archived according to the platform’s data retention policies.
 * Membership records are updated when users join or leave forums.
 
+* Create Posts:
+
+1. Types of Data Involved:
+
+* PostID (Integer, Primary Key): Unique identifier for each post.
+* Content (String): The content of the post.
+* ImageURL (String, Nullable): URL or binary data for an image associated with the post; can be null if no image is included.
+* Creation Date (Date): The date when the post was created.
+* IsPublic (Boolean): Indicates if the post is public or specific to a forum.
+* ForumID (Integer, Foreign Key, Nullable): References the ForumID of the forum if the post is specific to a forum; null if the post is public.
+* UserID (Integer, Foreign Key): References the UserID of the user who created the post.
+
+2. Frequency of Use:
+
+* Each time a user creates a new post.
+
+3. Access Capabilities:
+
+* Users can create posts with content and optionally add an image.
+* Users can specify whether the post is public or related to a specific forum.
+* Public posts can be viewed by all users.
+* Forum-specific posts are visible only to users who are members of the forum.
+
+4. Data Entities and Their Relationships:
+
+* Post ↔ PostID (One-to-One): Each post has a unique identifier.
+* Post ↔ Content (One-to-One): Each post has content.
+* Post ↔ ImageURL (One-to-One, Nullable): Each post can have an associated image.
+* Post ↔ Creation Date (One-to-One): Each post has a creation date.
+* Post ↔ IsPublic (One-to-One): Each post has a visibility status (public or forum-specific).
+* Post ↔ ForumID (Many-to-One, Nullable): If the post is related to a forum, it references the ForumID; null for public posts.
+* Post ↔ UserID (Many-to-One): Each post is created by a single user.
+* User ↔ Post (One-to-Many): A user can create multiple posts.
+* Forum ↔ Post (One-to-Many, Nullable): A forum can have multiple posts if the post is specific to a forum.
+
+5. Integrity Constraints:
+
+* PostID must be unique.
+* Content should not be empty and should fit within character limits.
+* ImageURL should be in a valid format and within size limits, if provided.
+* Creation Date should be recorded automatically when the post is created.
+* ForumID should be null for public posts and valid for forum-specific posts.
+
+6. Data Retention Requirements:
+ 
+* Information about posts (PostID, content, image, creation date, visibility, forum association, user) is retained as long as the post is active.
+* If a post is deleted, related images should be removed or archived according to the platform’s data retention policies.
+
 
 ## Design constraints
 * University platform compatibility: The application must integrate with the existing university system. No significant changes in this system are allowed, so the new platform must be compatible and respect the existing data structure.
