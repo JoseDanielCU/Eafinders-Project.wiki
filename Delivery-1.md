@@ -1020,7 +1020,36 @@ guidance.
 * Device Responsiveness: The site should be fully responsive and perform optimally on various devices, including desktops, tablets, and smartphones.
 
 ## Logical database requirements
+* Login:
+1. Types of data involved:
 
+* Email Address (String)
+* Password (String)
+* Profile Picture (String - URL or Binary)
+* User Description (String)
+2. Frequency of use:
+
+* Each time a user attempts to log in.
+3. Access capabilities:
+
+* Users can enter their email and password to access their account.
+* The system verifies the email and password against the stored records.
+* The profile picture and user description are loaded upon successful login for display purposes.
+4. Data entities and their relationships:
+
+* User ↔ Email Address (One-to-One): Each user has a unique email address.
+* User ↔ Password (One-to-One): Each user has a password associated with their account.
+* User ↔ Profile Picture (One-to-One): Each user has one profile picture.
+* User ↔ User Description (One-to-One): Each user has a description associated with their profile.
+5. Integrity constraints:
+
+* The email address must be unique in the database.
+* The password must be stored securely.
+* The profile picture must be in a valid format and size.
+* The user description should have a character limit to ensure it fits within the design of the platform.
+6. Data retention requirements:
+
+* The email, password, profile picture, and user description are retained as long as the user's account is active.
 ## Design constraints
 * University platform compatibility: The application must integrate with the existing university system. No significant changes in this system are allowed, so the new platform must be compatible and respect the existing data structure.
 
