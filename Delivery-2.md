@@ -20,3 +20,12 @@ Here is the link of the repository of the actual development:
 Here is the video of the 2nd Delivery
 * https://youtu.be/2yKTPfJA454
 # Project Managment
+* Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?).
+a
+
+* Report Sprint retrospective (the team must answer: What should we continue to do (best practices)? What should we start doing (process improvements)? What should we stop doing (process problems and bottlenecks)?). 
+
+* Develop class assignments and add them to the wiki. 
+
+* Requirements with updated status, tasks, and responsible individuals.
+
