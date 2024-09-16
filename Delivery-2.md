@@ -1,7 +1,7 @@
 # Arquitecture and Data
 ## Deployment Diagram
 Here is the Deployment Diagram of EAFINDERS website:
-*https://github.com/JoseDanielCU/Eafinders-Project/blob/main/Deployment%20Diagram.jpg
+* https://github.com/JoseDanielCU/Eafinders-Project/blob/main/Deployment%20Diagram.jpg
 
 ## Component Diagram
 Here is the Component Diagram of EAFINDERS website:
