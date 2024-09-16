@@ -14,5 +14,9 @@ Here is the data model (RDS) of EAFINDERS website in png and xmi format:
 * https://github.com/JoseDanielCU/Eafinders-Project/blob/main/EafindersDatabase(RDS).xmi
 # Mockups
 # Repository
+Here is the link of the repository of the actual development:
+* https://github.com/JoseDanielCU/Eafinders-Project/tree/Development
 # Video
+Here is the video of the 2nd Delivery
+* https://youtu.be/2yKTPfJA454
 # Project Managment
