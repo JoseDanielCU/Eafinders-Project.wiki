@@ -13,6 +13,7 @@ Here is the data model (RDS) of EAFINDERS website in png and xmi format:
 * https://github.com/JoseDanielCU/Eafinders-Project/blob/main/DatabaseDiagram(RDS).png
 * https://github.com/JoseDanielCU/Eafinders-Project/blob/main/EafindersDatabase(RDS).xmi
 # Mockups
+![Mock-ups for the EAFINDER proyect](https://imgur.com/a/96AkRcT)
 # Repository
 Here is the link of the repository of the actual development:
 * https://github.com/JoseDanielCU/Eafinders-Project/tree/Development
