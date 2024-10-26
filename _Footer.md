@@ -30,6 +30,13 @@ Pycharm IDE
 No changes were made 
 
 
+
+
+
+
+
+
+
 1.2 Component Diagram
 Here is the Component Diagram of EAFINDERS website:
 
@@ -83,6 +90,18 @@ Descriptions for each module:
 -Manage reports: Admins review and handle reports submitted by users regarding inappropriate content or behavior 
 
  
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 1.3 Data Model
@@ -147,6 +166,26 @@ These modules work together to support a social platform with user interactions,
 
  
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 2. Corporate Image 
 
 ![Captura de pantalla 2024-10-25 164645](https://github.com/user-attachments/assets/7c8edde6-9d71-4b43-b69b-cd2561d8dd3a)
@@ -157,6 +196,27 @@ These modules work together to support a social platform with user interactions,
 Elements that determine the identity of your brand (project):  
 
 EAFINDERS aims to simplify social connections for eafit university students by using their university email addresses, avoiding the problem of searching for usernames on platforms like Instagram or Twitter. The platform is designed to help new students easily find others in their academic program or with similar interests through hobbies or career forums. It provides a structured environment where students can engage in focused discussions and quickly gather opinions from other people. The main advantage is the ease of connecting with people in the same field or with shared interests, improving the overall university experience. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 3. Repository 
@@ -170,6 +230,24 @@ https://github.com/JoseDanielCU/Eafinders-Project/tree/Development
  
 
  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 4. Format for Acceptance and Usability Testing (Developed in spanish) 
 
@@ -381,11 +459,33 @@ Criterio de Evaluación:
 
  
 
-VIDEOOOO 
+Videos:
+
+https://youtu.be/WQuA4EHxPh8?si=CGjazS8qhczUInZx
+
+
+
+https://youtu.be/fJAXdgIQX00?si=_DNPumN3tKbJir5q
 
  
 
  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 5. Project Management 
 
