@@ -231,7 +231,9 @@ EAFINDERS aims to simplify social connections for eafit university students by u
 
  
 
-[Update the GitHub repository with commits from each team member. Ensure that each commit includes descriptive and clear comments.] 
+Here is the link of the repository of the actual development:
+
+https://github.com/JoseDanielCU/Eafinders-Project/tree/Development
 
  
 
