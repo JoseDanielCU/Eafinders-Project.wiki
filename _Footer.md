@@ -639,9 +639,12 @@ Overcommitting: Stop taking on more work than the team can handle in a sprint, a
 
  
 
-[1. Pitch from a single team member. 
+During the recent sprint, our team successfully completed the development and integration of several core features for the EAFINDERS platform. This includes the login system, reporting functionalities for forums and chats, user profile viewing, search panel, forum creation, notification system, private messaging, and profile editing. Each task was distributed among the team members, who collaborated to ensure seamless implementation and testing.
 
-2. Demo of functionality by member, they must be the most representative of the problem. Present the requirements developed for this Sprint, remembering that they must be those of greatest value to the final product.] 
+2. The demos were tested in the following videos:
+-https://youtu.be/fJAXdgIQX00?si=_DNPumN3tKbJir5q
+
+-https://youtu.be/WQuA4EHxPh8?si=CGjazS8qhczUInZx
 
  
 
