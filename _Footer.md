@@ -16,10 +16,10 @@ ____________________________________________________________
 
  
 
-1.1. Deployment Diagram 
+1.1 Deployment Diagram
+Here is the Deployment Diagram of EAFINDERS website:
 
-![Captura de pantalla 2024-10-25 163545](https://github.com/user-attachments/assets/1e779234-e551-4b4f-b995-c3f034cf78d1)
-Used technologies:  
+https://github.com/JoseDanielCU/Eafinders-Project/blob/main/Deployment%20Diagram.jpg
 
 Python, django, javascript, framework, bootstrap (last versions) 
 
@@ -29,60 +29,11 @@ Pycharm IDE
 
 No changes were made 
 
- 
 
- 
+1.2 Component Diagram
+Here is the Component Diagram of EAFINDERS website:
 
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
- 
-
-1.2. Component Diagram  
-
- 
-![image](https://github.com/user-attachments/assets/528ea508-d3b2-4b51-bc15-09877b780c36)
-
-
- 
-
- 
+https://github.com/JoseDanielCU/Eafinders-Project/blob/main/Component%20Diagram.jpg
 
 Descriptions for each module: 
 
@@ -133,24 +84,12 @@ Descriptions for each module:
 
  
 
- 
 
- 
+1.3 Data Model
+Here is the data model (RDS) of EAFINDERS website in png and xmi format:
 
- 
-
- 
-
- 
-
- 
-
- 
-
-1.3. Data Model 
-
-![Captura de pantalla 2024-10-25 163817](https://github.com/user-attachments/assets/1815870c-a87e-47c4-949c-94be778e2e31)
-
+https://github.com/JoseDanielCU/Eafinders-Project/blob/main/DatabaseDiagram(RDS).png
+https://github.com/JoseDanielCU/Eafinders-Project/blob/main/EafindersDatabase(RDS).xmi
 Data dictionary (all elements of the data model are listed and briefly described): 
 
 1. Users Module 
@@ -198,13 +137,6 @@ Data dictionary (all elements of the data model are listed and briefly described
 -Supports reporting for forum comments, public chat messages, and other users. 
 
 These modules work together to support a social platform with user interactions, messaging, forums, and content moderation functionalities. 
-
- 
-
- 
-
- 
-
  
 
  
