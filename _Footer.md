@@ -495,6 +495,8 @@ https://youtu.be/fJAXdgIQX00?si=_DNPumN3tKbJir5q
 
 [Requirements in the requested structure and with acceptance criteria, updated status, tasks and responsible individuals.]  
 
+
+      
  
 
  
