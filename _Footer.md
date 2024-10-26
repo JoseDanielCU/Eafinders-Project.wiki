@@ -493,22 +493,90 @@ https://youtu.be/fJAXdgIQX00?si=_DNPumN3tKbJir5q
 
 5.1. Backlog 
 
-[Requirements in the requested structure and with acceptance criteria, updated status, tasks and responsible individuals.]  
+Requirement: Login System
 
-Due to the information schedule we do not have weekly recordings, but last week we finished the development of the add and delete friends system.
+Acceptance Criteria:
+Users can log in with their email and password.
+The system displays error messages for incorrect credentials.
+The user's session remains active until manually logged out.
+Status: Complete
+Tasks:
+Implement the login functionality (Camilo Melo).
+Add error handling and credential validation (Camilo Melo).
+Test the login flow (Jose Castañeda).
+Requirement: Reporting System for Forums and Public Chats
 
-Camilo Andres Melo did the login to the website. Jose Daniel Castañeda did the adding friends to your personal profile Martin Caballero did the deleting friends from your personal profile Miguel Angel Gomez did the editing of user profiles. Nicol Franchesca did the reporting system for forums and public chats
+Acceptance Criteria:
+Users can report inappropriate posts and messages.
+The system logs reports for review by an administrator.
+A confirmation is displayed to the user after submitting a report.
+Status: Complete
+Tasks:
+Implement the interface for reporting posts and messages (Nicol Garcia).
+Develop the logic for storing and managing reports (Nicol Garcia).
+Test the reporting flow and error handling (Martin Caballero).
+Requirement: View User Profiles
 
-In general we did not find major inconveniences when carrying out our tasks
+Acceptance Criteria:
+Users can view their own profile and other users' profiles.
+Profile information includes name, photo, friends, and posts.
+Status: Complete
+Tasks:
+Implement the user profile view (Miguel Gomez).
+Integrate the functionality for viewing other users' profiles (Miguel Gomez).
+Test profile viewing and access permissions (Jose Castañeda).
+Requirement: Search Panel
 
-Report Sprint retrospective (the team must answer: What should we continue to do (best practices)? What should we start doing (process improvements)? What should we stop doing (process problems and bottlenecks)?).
-The next task that we will do together will be to unify these tasks that we each did, make the platform to see your own profile and those of other users, make the user registration panel, we should unify the processes more to have a better team relationship and not always be the unification of individual work
+Acceptance Criteria:
+Users can search for other users and forums.
+The search panel displays relevant results based on keywords.
+Status: Complete
+Tasks:
+Develop the search interface (Camilo Melo).
+Implement the logic for search and result filtering (Martin Caballero).
+Test search functionality and result relevance (Nicol Garcia).
+Requirement: Forum Creation
 
-Develop class assignments and add them to the wiki.
+Acceptance Criteria:
+Users can create a new forum with a title, description, and category.
+The created forums appear in the list of available forums.
+Status: Complete
+Tasks:
+Design the interface for forum creation (Martin Caballero).
+Implement the functionality to save forum data (Camilo Melo).
+Validate required fields when creating a forum (Miguel Gomez).
+Test forum creation and error handling (Nicol Garcia).
+Requirement: Notification System
 
-Requirements with updated status, tasks, and responsible individuals.
+Acceptance Criteria:
+Users receive notifications about relevant activities (new friends, messages, etc.).
+Notifications can be marked as read or deleted.
+Status: Complete
+Tasks:
+Develop the notification system (Nicol Garcia).
+Implement the display and management of notifications (Jose Castañeda).
+Test notification delivery and display (Martin Caballero).
+Requirement: Private Chats
 
-Currently the login system, reports, adding friends, deleting friends and deleting friends are being developed, the following tasks will be to make the registration panel, see the user profiles, search panel and creation of forums, which They will be distributed equally and made together by the team.
+Acceptance Criteria:
+Users can send private messages to other users.
+The system displays notifications for new messages.
+Status: Complete
+Tasks:
+Implement private messaging functionality (Miguel Gomez).
+Design the private chat interface (Camilo Melo).
+Test message sending and receiving (Nicol Garcia).
+Requirement: Edit User Profile
+
+Acceptance Criteria:
+Users can edit their name, profile picture, and other details.
+Changes are immediately reflected in the profile.
+Status: Complete
+Tasks:
+Implement profile editing functionality (Martin Caballero).
+Add validation and error handling for profile edits (Jose Castañeda).
+Test profile editing and data updates (Camilo Melo).
+
       
  
 
